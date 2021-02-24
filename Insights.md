@@ -2,7 +2,7 @@
 Insights is a reporting and analytics hub for order management systems. Available on desktop or mobile devices Insights provides a window into your business through traditional reporting, trending analysis and real time notifications of activity as it happens.
 
 
-[Click to see demo](https://aoms-reporting.netlify.app/)
+<a href="https://aoms-reporting.netlify.app/" target="_blank">Click to see demo</a>
 
 ## Reporting
 
@@ -15,10 +15,10 @@ The reporting dashboard is a central place to manage all reporting needs.
 - Role based access to reports, configurable by administrator
 
 **Generate a report on your phone**
-![Generate Report](/images/OrdelityGenerateReportPhone.png)
+![Generate Report](images/OrdelityGenerateReportPhone.png)
 
 **Access reports from the file store**
-![Generate Report](/images/OrdelityFileStoragePhone.png)
+![Generate Report](images/OrdelityFileStoragePhone.png)
 
 ## Analytics
 The analytics dashboard provides trending analysis and flags activity requiring your attention.
@@ -37,6 +37,6 @@ Get the information you need when you need it through real time notifications.
 - Set thresholds to trigger notifications, e.g. when a customer hits a credit limit
 
 **Attention Required on orders**
-![Attention Required](/images/OrdelityAttentionRequiredDashboardPhone.png)
+![Attention Required](images/OrdelityAttentionRequiredDashboardPhone.png)
 
 
