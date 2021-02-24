@@ -15,10 +15,12 @@ The reporting dashboard is a central place to manage all reporting needs.
 - Role based access to reports, configurable by administrator
 
 **Generate a report on your phone**
-![Generate Report](images/OrdelityGenerateReportPhone.png)
+<!--- ![Generate Report](images/OrdelityGenerateReportPhone.png) -->
+<center><img src="images/OrdelityGenerateReportPhone.png" width="60%" height="60%" /></center>
 
 **Access reports from the file store**
-![Generate Report](images/OrdelityFileStoragePhone.png)
+<!-- ![Generate Report](images/OrdelityGenerateReportPhone.png) -->
+<center><img src="images/OrdelityGenerateReportPhone.png" width="60%" height="60%" /></center>
 
 ## Analytics
 The analytics dashboard provides trending analysis and flags activity requiring your attention.
@@ -27,7 +29,8 @@ The analytics dashboard provides trending analysis and flags activity requiring 
 - List of in progress activities with items requiring attention flagged
 
 **Summary information, sales trending and Orders requiring attention** 
-![System Context](images/OrdelityDashboardPhone.png)
+<!-- ![System Context](images/OrdelityDashboardPhone.png) -->
+<center><img src="images/OrdelityDashboardPhone.png" width="60%" height="60%" /></center>
 
 ## Real Time Notifications
 Get the information you need when you need it through real time notifications. 
@@ -37,6 +40,6 @@ Get the information you need when you need it through real time notifications.
 - Set thresholds to trigger notifications, e.g. when a customer hits a credit limit
 
 **Attention Required on orders**
-![Attention Required](images/OrdelityAttentionRequiredDashboardPhone.png)
-
+<!-- ![Attention Required](images/OrdelityAttentionRequiredDashboardPhone.png) -->
+<center><img src="images/OrdelityAttentionRequiredDashboardPhone.png" width="60%" height="60%" /></center>
 
