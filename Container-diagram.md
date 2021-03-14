@@ -1,1 +1,1 @@
-![Container diagram](images/someimage.png)
+![Container diagram](images/OrdelityInsightsContainer.png)
